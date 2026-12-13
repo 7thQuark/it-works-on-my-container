@@ -4,22 +4,15 @@ Thirteen small, copy-paste guides for setting up real projects from scratch. Eve
 
 Each guide lives in its own repo, so you can clone just the one you want.
 
-## The main four: one task API, four stacks
-
-The same tiny API (list, add and delete tasks) built four ways. Pick your language, or read them side by side to see how each stack does the same job.
-
-| Guide | Stack | What it shows |
-|---|---|---|
-| [flask-mariadb](https://github.com/7thQuark/flask-mariadb) | Python · Flask · MariaDB | The original. A minimal Flask API with a real database, wired together with Docker Compose. |
-| [fastapi-postgres](https://github.com/7thQuark/fastapi-postgres) | Python · FastAPI · PostgreSQL | The same API in FastAPI, with request validation and free interactive docs at `/docs`. |
-| [go-postgres](https://github.com/7thQuark/go-postgres) | Go · net/http · PostgreSQL | No framework, just Go's standard library router, built into a tiny multi-stage image. |
-| [node-express-mongodb](https://github.com/7thQuark/node-express-mongodb) | Node · Express · MongoDB | The JavaScript take, storing tasks as documents instead of table rows. |
-
-## More guides
+## The guides
 
 | Guide | What you build |
 |---|---|
+| [fastapi-postgres](https://github.com/7thQuark/fastapi-postgres) | A small task API (list, add, delete) in FastAPI, with request validation and free interactive docs at `/docs`. (Python · FastAPI · PostgreSQL) |
+| [go-postgres](https://github.com/7thQuark/go-postgres) | The same task API with no framework, just Go's standard library router, built into a tiny multi-stage image. (Go · net/http · PostgreSQL) |
+| [node-express-mongodb](https://github.com/7thQuark/node-express-mongodb) | The same task API in JavaScript, storing tasks as documents instead of table rows. (Node · Express · MongoDB) |
 | [nginx-reverse-proxy](https://github.com/7thQuark/nginx-reverse-proxy) | Put Nginx in front of an app so it's served on a clean port, with the app itself hidden from the outside. |
+| [flask-mariadb](https://github.com/7thQuark/flask-mariadb) | The same task API in Flask, with a real database wired in through Docker Compose. (Python · Flask · MariaDB) |
 | [redis-job-queue](https://github.com/7thQuark/redis-job-queue) | A web endpoint that queues slow jobs in Redis and a separate worker that processes them. The pattern behind most background-job systems. |
 | [websocket-chat](https://github.com/7thQuark/websocket-chat) | A live chat room in one small Node server and one HTML page. Open two tabs and talk to yourself. |
 | [static-site-nginx](https://github.com/7thQuark/static-site-nginx) | A plain HTML/CSS site served by Nginx, with compression, caching and a custom 404 page. |
